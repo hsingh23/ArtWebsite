@@ -64,8 +64,7 @@ interaction. Nothing else.
   rewritten on 2026-09-08 to enforce that (see CHANGELOG.md note).
 - Images are committed under `assets/images/`; referenced with relative paths
   only. Keep new assets there.
-- Do not commit `.DS_Store` (two slipped in historically; leave them unless
-  doing a dedicated cleanup commit that also updates `.gitignore`).
+- `.DS_Store` is ignored; do not commit it.
 
 ## Gotchas
 
@@ -74,8 +73,8 @@ interaction. Nothing else.
 - **Formoid form** posts to `https://mobirise.eu/` with a hidden token; it is
   the builder's form backend, not a custom endpoint. The `mailto:` nav link
   (art@paintinginbali.com) is the reliable contact path today.
-- **Placeholder content is everywhere**: `https://mobiri.se` links, lorem-ipsum
-  intro, fake phone/address/testimonials, "Intro with video" heading. Check
+- **Placeholder content is everywhere**: `https://mobiri.se` social links,
+  lorem-ipsum intro, fake phone/address/testimonials, "Intro with video" heading. Check
   before "fixing" — some are intentional-until-replaced (decision 005).
 - **Mixed branding** ("Rossi Art" vs "Painting in Bali" vs "Antonio Rossi /
   Chicago") — template persona vs actual domain identity.
