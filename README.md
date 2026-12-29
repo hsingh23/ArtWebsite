@@ -89,15 +89,13 @@ builder-generated values already scoped to the published page.)
 
 ## Notes and known debt
 
-- Many links still point to the Mobirise placeholder `https://mobiri.se`
-  (nav Home/Portfolio, buttons, social icons, footer) — leftover template
-  defaults awaiting real destinations.
+- The social icons still point to the Mobirise placeholder `https://mobiri.se`,
+  and the footer "Services" link has no section to go to.
 - Some copy is template filler ("Lorem ipsum" intro, "Intro with video"
   heading, placeholder phone `+1 555 123 4567`, address, and testimonials).
 - Branding is mixed: hero says "Rossi Art", navbar says "Painting in Bali",
   about text describes "Antonio Rossi … from Chicago" — template persona
   versus actual Bali-based identity need reconciling.
-- `assets/.DS_Store` and root `.DS_Store` are macOS noise committed by accident.
 
 See `AGENTS.md` for working conventions and `architectural-diary/` for the
 project's history and decision records.
